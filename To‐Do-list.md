@@ -11,3 +11,13 @@ An admin user can:
 - Create a lyric on an album
 - Create an album on an artist
 - Create an artist
+
+
+***
+
+A non-admin user can:
+
+- Add a favourite lyrics
+- Add a favourite album
+- Add a favourite artist
+- List all their favourites lyrics, albums, artists
